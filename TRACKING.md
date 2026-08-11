@@ -1,1 +1,2 @@
 - [x] Implementation started for Issue #10: feat(security): add two-factor authentication (2FA) for admin accounts
+- [x] Implementation started for Issue #9: fix(backend): create a redis cache invalidation strategy for news updates
